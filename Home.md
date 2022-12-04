@@ -1,1 +1,1 @@
-Welcome to the Wally wiki!
+La documentacion de funciones se encuentra en https://ltherreraro.github.io/Wally/
