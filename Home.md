@@ -1,11 +1,11 @@
-#Wally
-##Integrantes
+# Wally
+## Integrantes
 * Lizeth Tatiana Herrera
 * Maicol Fontecha 
 * Brayan David Quintero
 * Juan Camilo Sierra 
-##Descripción breve del proyecto
-###Wally
+## Descripción breve del proyecto
+### Wally
 Recolector de basura espacios cerrados usando esp32
 Es un dispositivo robótico con capacidad de navegación por espacios abiertos y cerrados, reconocimiento y transmisión de imagen y video, con la finalidad de ver e identificar objetos del entorno y disponer de ellos (levantarlos, recogerlos y llevarlos a un sitio específico). Inicialmente pensado para labores de aseo, puede ser fácilmente utilizado en otros entornos que por sus condiciones representen un riesgo para la vida humana y animal (recintos con riesgos biológicos, edificios al borde del colapso, entre otros), que se puede validar a través de una aplicación
 
