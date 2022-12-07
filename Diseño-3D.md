@@ -1,5 +1,4 @@
-##Diseño 3D
-
+###Diseño 3D
 Para el diseño de la estructura se realizó en el programa FreeCAD en el cual cada pieza se tomó por separado para ensamblar después de la impresión, esta es la mejor forma de presentar el carro ya que cuenta con un diseño optimo para las labores que tiene presupuestado hacer.
 Las siguientes imágenes muestran cada pieza ensamblada:
 #### Pieza principal
