@@ -1,6 +1,6 @@
 # Wally
 ## Integrantes
-* Lizeth Tatiana Herrera
+* Lisseth Tatiana Herrera
 * Maicol Fontecha 
 * Brayan David Quintero
 * Juan Camilo Sierra 
