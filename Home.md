@@ -1,4 +1,8 @@
 # Wally
+
+## Pagina oficial
+https://ltherreraro.github.io/Wally/
+
 ## Integrantes
 * Lisseth Tatiana Herrera
 * Maicol Fontecha 
@@ -11,7 +15,7 @@
 Recolector de basura espacios cerrados usando esp32
 Es un dispositivo robótico con capacidad de navegación por espacios abiertos y cerrados, reconocimiento y transmisión de imagen y video, con la finalidad de ver e identificar objetos del entorno y disponer de ellos (levantarlos, recogerlos y llevarlos a un sitio específico). Inicialmente pensado para labores de aseo, puede ser fácilmente utilizado en otros entornos que por sus condiciones representen un riesgo para la vida humana y animal (recintos con riesgos biológicos, edificios al borde del colapso, entre otros), que se puede validar a través de una aplicación
 
-###ALCANCE
+### ALCANCE
 Durante la primera iteración, estamos trabajando para que Wally pueda recorrer un espacio cerrado relativamente pequeño (por ejemplo, un salón) evitando obstáculos y la identificación de objetos a través de la cámara de manera limitada.
 
 ### DIAGRAMA CAJA NEGRA
@@ -46,7 +50,7 @@ A continuación se muestra un diagrama general
 
 ### REQUERIMENTOS FUNCIONALES
 Recepción y transmisión de imágenes, streaming video, detección de imágenes vía imagen y sensor ultrasonido, capacidad de navegación, recolección del objeto, conectividad inalámbrica (Wi-Fi, Bluetooth).
-###REQUERIMENTOS NO FUNCIONALES
+### REQUERIMENTOS NO FUNCIONALES
 Estabilidad, fiabilidad, precisión el el reconocimiento y recolección de objeto, facilidad de uso.
 ### 
 | Equipo | Corriente (in)| Voltaje (in)  |
@@ -57,8 +61,5 @@ Estabilidad, fiabilidad, precisión el el reconocimiento y recolección de objet
 | MOTOR  | 400mA  | 6V-9V |
 | ULTRASONIO  | 15mA  |  5V  |
 | L9110(PUENTE H)  | 0.5mA  | 2.5V-12V |
-| MORSUN  | 800mA  |4.5v-36v  |
 
-MORSUN: Salida 2000mA a 5V o 3,3V
 
-La documentación de funciones se encuentra en https://ltherreraro.github.io/Wally/
